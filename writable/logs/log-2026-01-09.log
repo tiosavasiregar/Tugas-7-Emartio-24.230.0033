@@ -1,0 +1,803 @@
+ERROR - 2026-01-09 06:34:34 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-09 06:35:57 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-09 06:36:40 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-09 06:36:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-09 06:38:35 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-09 06:44:27 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2026-01-09 06:45:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 D:\XAMPP\htdocs\project-ci4\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 D:\XAMPP\htdocs\project-ci4\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 D:\XAMPP\htdocs\project-ci4\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 D:\XAMPP\htdocs\project-ci4\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 D:\XAMPP\htdocs\project-ci4\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-01-09 08:08:23 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: barang]
+in APPPATH\Views\barang\index.php on line 33.
+ 1 APPPATH\Views\barang\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(21): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 08:14:06 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: barang]
+in APPPATH\Views\barang\index.php on line 33.
+ 1 APPPATH\Views\barang\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(21): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 08:15:57 --> ErrorException: Undefined array key "id_barang "
+[Method: GET, Route: barang]
+in APPPATH\Views\barang\index.php on line 33.
+ 1 APPPATH\Views\barang\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_barang "', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(21): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 08:16:01 --> ErrorException: Undefined array key "id_barang "
+[Method: GET, Route: barang]
+in APPPATH\Views\barang\index.php on line 33.
+ 1 APPPATH\Views\barang\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_barang "', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(21): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 09:26:52 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: barang]
+in APPPATH\Views\barang\index.php on line 26.
+ 1 APPPATH\Views\barang\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(21): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+ERROR - 2026-01-09 09:27:25 --> mysqli_sql_exception: Unknown column 'nama' in 'field list' in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 D:\XAMPP\htdocs\project-ci4\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAMPP\htdocs\project-ci4\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAMPP\htdocs\project-ci4\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAMPP\htdocs\project-ci4\app\Controllers\pelanggan.php(29): CodeIgniter\Model->insert(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+#9 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#10 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 D:\XAMPP\htdocs\project-ci4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAMPP\htdocs\project-ci4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAMPP\htdocs\project-ci4\system\rewrite.php(44): require_once('D:\\XAMPP\\htdocs...')
+#15 {main}
+CRITICAL - 2026-01-09 09:27:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nama' in 'field list'
+[Method: POST, Route: pelanggan/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (:nama:, :alamat:, :no_hp:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\pelanggan.php(29): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 09:27:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nama' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (:nama:, :alamat:, :no_hp:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\pelanggan.php(29): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 09:27:25 --> [Caused by] mysqli_sql_exception: Unknown column 'nama' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (:nama:, :alamat:, :no_hp:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\pelanggan.php(29): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+ERROR - 2026-01-09 09:49:43 --> mysqli_sql_exception: Unknown column 'nama' in 'field list' in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 D:\XAMPP\htdocs\project-ci4\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAMPP\htdocs\project-ci4\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAMPP\htdocs\project-ci4\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAMPP\htdocs\project-ci4\app\Controllers\pelanggan.php(29): CodeIgniter\Model->insert(Array)
+#8 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+#9 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#10 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 D:\XAMPP\htdocs\project-ci4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAMPP\htdocs\project-ci4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAMPP\htdocs\project-ci4\system\rewrite.php(44): require_once('D:\\XAMPP\\htdocs...')
+#15 {main}
+CRITICAL - 2026-01-09 09:49:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nama' in 'field list'
+[Method: POST, Route: pelanggan/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (:nama:, :alamat:, :no_hp:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\pelanggan.php(29): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 09:49:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nama' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (:nama:, :alamat:, :no_hp:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\pelanggan.php(29): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 09:49:43 --> [Caused by] mysqli_sql_exception: Unknown column 'nama' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (NULL, \'Pekajangan\', NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`nama`, `alamat`, `no_hp`) VALUES (:nama:, :alamat:, :no_hp:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\pelanggan.php(29): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+ERROR - 2026-01-09 10:11:06 --> mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list' in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transak...', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transak...')
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transak...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transak...', Array, false)
+#4 D:\XAMPP\htdocs\project-ci4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAMPP\htdocs\project-ci4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAMPP\htdocs\project-ci4\app\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+#7 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#8 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAMPP\htdocs\project-ci4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAMPP\htdocs\project-ci4\system\rewrite.php(44): require_once('D:\\XAMPP\\htdocs...')
+#14 {main}
+CRITICAL - 2026-01-09 10:11:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:11:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:11:06 --> [Caused by] mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+ERROR - 2026-01-09 10:11:58 --> mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list' in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transak...', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transak...')
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transak...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transak...', Array, false)
+#4 D:\XAMPP\htdocs\project-ci4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAMPP\htdocs\project-ci4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAMPP\htdocs\project-ci4\app\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+#7 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#8 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAMPP\htdocs\project-ci4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAMPP\htdocs\project-ci4\system\rewrite.php(44): require_once('D:\\XAMPP\\htdocs...')
+#14 {main}
+CRITICAL - 2026-01-09 10:11:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:11:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:11:58 --> [Caused by] mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+ERROR - 2026-01-09 10:12:46 --> mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list' in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transak...', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transak...')
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transak...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transak...', Array, false)
+#4 D:\XAMPP\htdocs\project-ci4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAMPP\htdocs\project-ci4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAMPP\htdocs\project-ci4\app\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+#7 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#8 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAMPP\htdocs\project-ci4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAMPP\htdocs\project-ci4\system\rewrite.php(44): require_once('D:\\XAMPP\\htdocs...')
+#14 {main}
+CRITICAL - 2026-01-09 10:12:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:12:46 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:12:46 --> [Caused by] mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+ERROR - 2026-01-09 10:12:48 --> mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list' in D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\project-ci4\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transak...', 0)
+#1 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transak...')
+#2 D:\XAMPP\htdocs\project-ci4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transak...')
+#3 D:\XAMPP\htdocs\project-ci4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transak...', Array, false)
+#4 D:\XAMPP\htdocs\project-ci4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAMPP\htdocs\project-ci4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAMPP\htdocs\project-ci4\app\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+#7 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#8 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 D:\XAMPP\htdocs\project-ci4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAMPP\htdocs\project-ci4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\XAMPP\htdocs\project-ci4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAMPP\htdocs\project-ci4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAMPP\htdocs\project-ci4\system\rewrite.php(44): require_once('D:\\XAMPP\\htdocs...')
+#14 {main}
+CRITICAL - 2026-01-09 10:12:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:12:48 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:12:48 --> [Caused by] mysqli_sql_exception: Unknown column 'transaksi.jumlah' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `transaksi`.`id_transaksi`, `barang`.`nama_barang`, `transaksi`.`jumlah`, `transaksi`.`total`
+FROM `transaksi`
+JOIN `barang` ON `barang`.`id_barang` = `transaksi`.`id_barang`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:26:33 --> ErrorException: Undefined variable $barang
+[Method: GET, Route: transaksi/create]
+in APPPATH\Views\transaksi\create.php on line 24.
+ 1 APPPATH\Views\transaksi\create.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $barang', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php', 24)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('transaksi/create', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(42): view('transaksi/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:28:33 --> ErrorException: Undefined variable $barang
+[Method: GET, Route: transaksi/create]
+in APPPATH\Views\transaksi\create.php on line 28.
+ 1 APPPATH\Views\transaksi\create.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $barang', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php', 28)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('transaksi/create', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(42): view('transaksi/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:31:01 --> ErrorException: Undefined array key "id_pelanggan"
+[Method: GET, Route: transaksi/create]
+in APPPATH\Views\transaksi\create.php on line 17.
+ 1 APPPATH\Views\transaksi\create.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_pelanggan"', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php', 17)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('transaksi/create', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(45): view('transaksi/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
+CRITICAL - 2026-01-09 10:33:19 --> ErrorException: Undefined array key "id_pelanggan"
+[Method: GET, Route: transaksi/create]
+in APPPATH\Views\transaksi\create.php on line 17.
+ 1 APPPATH\Views\transaksi\create.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_pelanggan"', 'D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php', 17)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\XAMPP\\htdocs\\project-ci4\\app\\Views\\transaksi\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('transaksi/create', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(45): view('transaksi/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAMPP\\htdocs\\project-ci4\\public\\index.php')
